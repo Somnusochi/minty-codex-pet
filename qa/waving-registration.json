@@ -1,0 +1,174 @@
+{
+  "ok": true,
+  "operation": "whole-frame integer translation",
+  "translatedFrame": 2,
+  "translation": [
+    9,
+    0
+  ],
+  "bodyPartPixelsModified": false,
+  "before": [
+    {
+      "index": 0,
+      "bbox": [
+        30,
+        5,
+        162,
+        203
+      ],
+      "lowerCentroidX": 94.92,
+      "shoe": {
+        "bbox": [
+          82,
+          189,
+          111,
+          203
+        ],
+        "center_x": 96.5,
+        "bottom": 203
+      }
+    },
+    {
+      "index": 1,
+      "bbox": [
+        30,
+        5,
+        161,
+        203
+      ],
+      "lowerCentroidX": 95.41,
+      "shoe": {
+        "bbox": [
+          82,
+          187,
+          112,
+          203
+        ],
+        "center_x": 97.0,
+        "bottom": 203
+      }
+    },
+    {
+      "index": 2,
+      "bbox": [
+        21,
+        5,
+        171,
+        203
+      ],
+      "lowerCentroidX": 85.97,
+      "shoe": {
+        "bbox": [
+          73,
+          186,
+          102,
+          203
+        ],
+        "center_x": 87.5,
+        "bottom": 203
+      }
+    },
+    {
+      "index": 3,
+      "bbox": [
+        30,
+        5,
+        161,
+        203
+      ],
+      "lowerCentroidX": 95.16,
+      "shoe": {
+        "bbox": [
+          80,
+          186,
+          112,
+          203
+        ],
+        "center_x": 96.0,
+        "bottom": 203
+      }
+    }
+  ],
+  "after": [
+    {
+      "index": 0,
+      "bbox": [
+        30,
+        5,
+        162,
+        203
+      ],
+      "lowerCentroidX": 94.92,
+      "shoe": {
+        "bbox": [
+          82,
+          189,
+          111,
+          203
+        ],
+        "center_x": 96.5,
+        "bottom": 203
+      }
+    },
+    {
+      "index": 1,
+      "bbox": [
+        30,
+        5,
+        161,
+        203
+      ],
+      "lowerCentroidX": 95.41,
+      "shoe": {
+        "bbox": [
+          82,
+          187,
+          112,
+          203
+        ],
+        "center_x": 97.0,
+        "bottom": 203
+      }
+    },
+    {
+      "index": 2,
+      "bbox": [
+        30,
+        5,
+        180,
+        203
+      ],
+      "lowerCentroidX": 94.97,
+      "shoe": {
+        "bbox": [
+          82,
+          186,
+          111,
+          203
+        ],
+        "center_x": 96.5,
+        "bottom": 203
+      }
+    },
+    {
+      "index": 3,
+      "bbox": [
+        30,
+        5,
+        161,
+        203
+      ],
+      "lowerCentroidX": 95.16,
+      "shoe": {
+        "bbox": [
+          80,
+          186,
+          112,
+          203
+        ],
+        "center_x": 96.0,
+        "bottom": 203
+      }
+    }
+  ]
+}

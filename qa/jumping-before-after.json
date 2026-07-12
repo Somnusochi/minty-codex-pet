@@ -1,5 +1,5 @@
 {
-  "verdict": "new_more_natural",
+  "verdict": "new_more_natural_and_scale_matched",
   "before": {
     "summary": {
       "spriteCenterRange": 0.5,
@@ -95,19 +95,19 @@
   "after": {
     "summary": {
       "spriteCenterRange": 0.5,
-      "lowerBodyCenterRange": 1.1,
+      "lowerBodyCenterRange": 1.11,
       "topSequence": [
-        49,
+        45,
+        0,
         3,
-        5,
-        3,
-        49
+        0,
+        45
       ],
       "bottomSequence": [
         203,
-        197,
-        161,
-        197,
+        199,
+        163,
+        199,
         203
       ]
     },
@@ -116,70 +116,70 @@
         "index": 0,
         "label": "anticipation",
         "bbox": [
-          36,
-          49,
-          156,
+          34,
+          45,
+          157,
           203
         ],
-        "spriteCenterX": 96.0,
-        "lowerBodyCentroidX": 95.88,
-        "top": 49,
+        "spriteCenterX": 95.5,
+        "lowerBodyCentroidX": 95.34,
+        "top": 45,
         "bottom": 203
       },
       {
         "index": 1,
         "label": "lift",
         "bbox": [
-          30,
-          3,
-          163,
-          197
+          28,
+          0,
+          164,
+          199
         ],
-        "spriteCenterX": 96.5,
-        "lowerBodyCentroidX": 96.29,
-        "top": 3,
-        "bottom": 197
+        "spriteCenterX": 96.0,
+        "lowerBodyCentroidX": 95.82,
+        "top": 0,
+        "bottom": 199
       },
       {
         "index": 2,
         "label": "apex",
         "bbox": [
-          28,
-          5,
-          164,
-          161
+          26,
+          3,
+          165,
+          163
         ],
-        "spriteCenterX": 96.0,
-        "lowerBodyCentroidX": 95.46,
-        "top": 5,
-        "bottom": 161
+        "spriteCenterX": 95.5,
+        "lowerBodyCentroidX": 94.95,
+        "top": 3,
+        "bottom": 163
       },
       {
         "index": 3,
         "label": "descent",
         "bbox": [
-          30,
-          3,
-          163,
-          197
+          28,
+          0,
+          164,
+          199
         ],
-        "spriteCenterX": 96.5,
-        "lowerBodyCentroidX": 96.56,
-        "top": 3,
-        "bottom": 197
+        "spriteCenterX": 96.0,
+        "lowerBodyCentroidX": 96.06,
+        "top": 0,
+        "bottom": 199
       },
       {
         "index": 4,
         "label": "landing",
         "bbox": [
-          36,
-          49,
-          157,
+          34,
+          45,
+          158,
           203
         ],
-        "spriteCenterX": 96.5,
-        "lowerBodyCentroidX": 95.74,
-        "top": 49,
+        "spriteCenterX": 96.0,
+        "lowerBodyCentroidX": 95.24,
+        "top": 45,
         "bottom": 203
       }
     ]

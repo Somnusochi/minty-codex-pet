@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "method": "existing-HD-row-10-face-direction-derivation",
+  "row10Regenerated": false,
+  "row10ArtPreserved": true,
+  "ornamentSide": "viewer-left",
+  "shoeBaseline": 203,
+  "sourceMapping": [
+    {"row9": "000", "row10Body": "337.5", "face": "original-v2-000-up"},
+    {"row9": "022.5", "row10Body": "337.5", "face": "mirrored-aligned-337.5"},
+    {"row9": "045", "row10Body": "315", "face": "mirrored-aligned-315"},
+    {"row9": "067.5", "row10Body": "292.5", "face": "mirrored-aligned-292.5"},
+    {"row9": "090", "row10Body": "270", "face": "mirrored-aligned-270"},
+    {"row9": "112.5", "row10Body": "247.5", "face": "mirrored-aligned-247.5"},
+    {"row9": "135", "row10Body": "225", "face": "mirrored-aligned-225"},
+    {"row9": "157.5", "row10Body": "202.5", "face": "mirrored-aligned-202.5"}
+  ],
+  "invariants": {
+    "waistDownComparisonStartY": 120,
+    "waistDownChangedPixelsPerFrame": [0, 0, 0, 0, 0, 0, 0, 0],
+    "legsShoesFixed": true,
+    "skirtAndLowerHairPreserved": true,
+    "row9Row10SizeMatched": true,
+    "boundary157_5To180AreaRatio": 1.0067998555782887,
+    "boundary337_5To000AreaRatio": 1.0
+  }
+}

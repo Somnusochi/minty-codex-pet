@@ -22,9 +22,13 @@ Minty 是一位薄荷绿长发的 Codex 动画伴侣。她会陪着任务奔跑�
 
 ### 注视方向
 
-Minty 的 V2 图集增加了 16 个顺时针注视方向，每格相差 22.5 度。下面的预览依次经过 `000°` 向上、`090°` 向右、`180°` 向下、`270°` 向左及全部中间方向。
+Minty 的 V2 图集增加了 16 个顺时针注视方向，每格相差 22.5 度。第 9 行覆盖右半圈（`000°`–`157.5°`），第 10 行覆盖左半圈（`180°`–`337.5°`）。
 
-<img src="assets/previews/look-directions.gif" width="384" alt="Minty 16 方向光标注视预览">
+| 图集序列 | 动画 | 方向范围 |
+| --- | --- | --- |
+| 第 9 行 | <img src="assets/previews/look-row-9.gif" width="192" alt="Minty 第 9 行右半圈注视方向"> | 向上 → 向右 → 右下 |
+| 第 10 行 | <img src="assets/previews/look-row-10.gif" width="192" alt="Minty 第 10 行左半圈注视方向"> | 向下 → 向左 → 左上 |
+| 完整循环 | <img src="assets/previews/look-directions.gif" width="192" alt="Minty 完整 16 方向光标注视预览"> | `000°` → `337.5°` 顺时针 |
 
 ## 安装
 

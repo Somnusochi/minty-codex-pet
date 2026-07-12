@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "frames_root": "/private/tmp/minty-motion-v2/jump-final-v2/frames-final",
+  "frames_root": "/private/tmp/minty-motion-v2/final-jump-inspection",
   "states": [
     "jumping"
   ],
@@ -18,14 +18,14 @@
       "frames": [
         {
           "index": 0,
-          "file": "/private/tmp/minty-motion-v2/jump-final-v2/frames-final/jumping/00.png",
+          "file": "/private/tmp/minty-motion-v2/final-jump-inspection/jumping/00.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 12662,
+          "nontransparent_pixels": 13485,
           "bbox": [
-            36,
-            49,
-            156,
+            34,
+            45,
+            157,
             203
           ],
           "edge_pixels": 0,
@@ -33,59 +33,59 @@
         },
         {
           "index": 1,
-          "file": "/private/tmp/minty-motion-v2/jump-final-v2/frames-final/jumping/01.png",
+          "file": "/private/tmp/minty-motion-v2/final-jump-inspection/jumping/01.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 15170,
+          "nontransparent_pixels": 16150,
           "bbox": [
-            30,
-            3,
-            163,
-            197
+            28,
+            0,
+            164,
+            199
           ],
-          "edge_pixels": 0,
+          "edge_pixels": 24,
           "chroma_adjacent_pixels": 0
         },
         {
           "index": 2,
-          "file": "/private/tmp/minty-motion-v2/jump-final-v2/frames-final/jumping/02.png",
+          "file": "/private/tmp/minty-motion-v2/final-jump-inspection/jumping/02.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 14444,
+          "nontransparent_pixels": 15303,
           "bbox": [
-            28,
-            5,
-            164,
-            161
+            26,
+            3,
+            165,
+            163
           ],
           "edge_pixels": 0,
           "chroma_adjacent_pixels": 0
         },
         {
           "index": 3,
-          "file": "/private/tmp/minty-motion-v2/jump-final-v2/frames-final/jumping/03.png",
+          "file": "/private/tmp/minty-motion-v2/final-jump-inspection/jumping/03.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 15151,
+          "nontransparent_pixels": 16162,
           "bbox": [
-            30,
-            3,
-            163,
-            197
+            28,
+            0,
+            164,
+            199
           ],
-          "edge_pixels": 0,
+          "edge_pixels": 24,
           "chroma_adjacent_pixels": 0
         },
         {
           "index": 4,
-          "file": "/private/tmp/minty-motion-v2/jump-final-v2/frames-final/jumping/04.png",
+          "file": "/private/tmp/minty-motion-v2/final-jump-inspection/jumping/04.png",
           "width": 192,
           "height": 208,
-          "nontransparent_pixels": 12691,
+          "nontransparent_pixels": 13542,
           "bbox": [
-            36,
-            49,
-            157,
+            34,
+            45,
+            158,
             203
           ],
           "edge_pixels": 0,

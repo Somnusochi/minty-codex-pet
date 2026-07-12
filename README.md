@@ -22,9 +22,13 @@ Minty is a mint-haired animated companion for Codex. She runs alongside your tas
 
 ### Look directions
 
-Minty's v2 atlas includes 16 clockwise look directions in 22.5-degree steps. This preview cycles through `000°` up, `090°` right, `180°` down, `270°` left, and every intermediate direction.
+Minty's v2 atlas includes 16 clockwise look directions in 22.5-degree steps. Row 9 covers the right half of the circle (`000°`–`157.5°`), while row 10 covers the left half (`180°`–`337.5°`).
 
-<img src="assets/previews/look-directions.gif" width="384" alt="Minty 16-direction cursor look preview">
+| Atlas sequence | Preview | Direction range |
+| --- | --- | --- |
+| Row 9 | <img src="assets/previews/look-row-9.gif" width="192" alt="Minty row 9 right-half look directions"> | Up → right → down-right |
+| Row 10 | <img src="assets/previews/look-row-10.gif" width="192" alt="Minty row 10 left-half look directions"> | Down → left → up-left |
+| Full loop | <img src="assets/previews/look-directions.gif" width="192" alt="Minty complete 16-direction cursor look preview"> | `000°` → `337.5°` clockwise |
 
 ## Install
 
