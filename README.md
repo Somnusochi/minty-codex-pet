@@ -19,16 +19,13 @@ Minty is a mint-haired animated companion for Codex. She runs alongside your tas
 | `waiting` | <img src="assets/previews/waiting.gif" width="192" alt="Minty waiting animation"> | Waits for approval or input. |
 | `running` | <img src="assets/previews/running.gif" width="192" alt="Minty working animation"> | Works on a tiny laptop while Codex is busy. |
 | `review` | <img src="assets/previews/review.gif" width="192" alt="Minty review animation"> | Inspects changes with a magnifying glass. |
+| V2 row 9 | <img src="assets/previews/look-row-9.gif" width="192" alt="Minty row 9 right-half look directions"> | Looks up, right, and down-right (`000°`–`157.5°`). |
+| V2 row 10 | <img src="assets/previews/look-row-10.gif" width="192" alt="Minty row 10 left-half look directions"> | Looks down, left, and up-left (`180°`–`337.5°`). |
+| V2 full look loop | <img src="assets/previews/look-directions.gif" width="192" alt="Minty complete 16-direction cursor look preview"> | Cycles clockwise through all 16 look directions. |
 
 ### Look directions
 
 Minty's v2 atlas includes 16 clockwise look directions in 22.5-degree steps. Row 9 covers the right half of the circle (`000°`–`157.5°`), while row 10 covers the left half (`180°`–`337.5°`).
-
-| Atlas sequence | Preview | Direction range |
-| --- | --- | --- |
-| Row 9 | <img src="assets/previews/look-row-9.gif" width="192" alt="Minty row 9 right-half look directions"> | Up → right → down-right |
-| Row 10 | <img src="assets/previews/look-row-10.gif" width="192" alt="Minty row 10 left-half look directions"> | Down → left → up-left |
-| Full loop | <img src="assets/previews/look-directions.gif" width="192" alt="Minty complete 16-direction cursor look preview"> | `000°` → `337.5°` clockwise |
 
 ## Install
 

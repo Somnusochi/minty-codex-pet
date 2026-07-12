@@ -19,16 +19,13 @@ Minty 是一位薄荷绿长发的 Codex 动画伴侣。她会陪着任务奔跑�
 | `waiting` | <img src="assets/previews/waiting.gif" width="192" alt="Minty 等待动画"> | 等待你的授权或输入。 |
 | `running` | <img src="assets/previews/running.gif" width="192" alt="Minty 工作动画"> | Codex 工作时使用迷你笔记本。 |
 | `review` | <img src="assets/previews/review.gif" width="192" alt="Minty 审查动画"> | 使用放大镜仔细检查修改。 |
+| V2 第 9 行 | <img src="assets/previews/look-row-9.gif" width="192" alt="Minty 第 9 行右半圈注视方向"> | 向上、向右及右下注视（`000°`–`157.5°`）。 |
+| V2 第 10 行 | <img src="assets/previews/look-row-10.gif" width="192" alt="Minty 第 10 行左半圈注视方向"> | 向下、向左及左上注视（`180°`–`337.5°`）。 |
+| V2 完整注视循环 | <img src="assets/previews/look-directions.gif" width="192" alt="Minty 完整 16 方向光标注视预览"> | 顺时针播放全部 16 个注视方向。 |
 
 ### 注视方向
 
 Minty 的 V2 图集增加了 16 个顺时针注视方向，每格相差 22.5 度。第 9 行覆盖右半圈（`000°`–`157.5°`），第 10 行覆盖左半圈（`180°`–`337.5°`）。
-
-| 图集序列 | 动画 | 方向范围 |
-| --- | --- | --- |
-| 第 9 行 | <img src="assets/previews/look-row-9.gif" width="192" alt="Minty 第 9 行右半圈注视方向"> | 向上 → 向右 → 右下 |
-| 第 10 行 | <img src="assets/previews/look-row-10.gif" width="192" alt="Minty 第 10 行左半圈注视方向"> | 向下 → 向左 → 左上 |
-| 完整循环 | <img src="assets/previews/look-directions.gif" width="192" alt="Minty 完整 16 方向光标注视预览"> | `000°` → `337.5°` 顺时针 |
 
 ## 安装
 
