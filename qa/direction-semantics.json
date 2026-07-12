@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "reviewer": "parent-labeled-normal-size-review",
+  "directions": [
+    {"direction":"000","verdict":"pass","expected":"up","observed":"frontal face with raised pupils and lifted chin","reason":"vertical up cue is clear at pet size"},
+    {"direction":"022.5","verdict":"pass","expected":"up-right","observed":"raised gaze with a small screen-right head turn","reason":"both axes begin the clockwise right arc"},
+    {"direction":"045","verdict":"pass","expected":"up-right","observed":"clear three-quarter screen-right gaze above center","reason":"right and up cues are both visible"},
+    {"direction":"067.5","verdict":"pass","expected":"up-right","observed":"near-horizontal right gaze with a remaining upward cue","reason":"continues smoothly toward 090"},
+    {"direction":"090","verdict":"pass","expected":"right","observed":"pupils, nose, face and hair overlap point screen-right","reason":"right cardinal is unmistakable"},
+    {"direction":"112.5","verdict":"pass","expected":"down-right","observed":"screen-right face with pupils beginning to lower","reason":"enters the lower-right quadrant"},
+    {"direction":"135","verdict":"pass","expected":"down-right","observed":"rightward face with clearly lowered gaze and chin","reason":"both right and down axes are visible"},
+    {"direction":"157.5","verdict":"pass","expected":"down-right","observed":"near-down gaze retaining a small screen-right turn","reason":"ends the right arc without reversal"},
+    {"direction":"180","verdict":"pass","expected":"down","observed":"frontal face with lowered pupils, softened eyelids and tucked chin","reason":"down cardinal is unmistakable and never becomes a back view"},
+    {"direction":"202.5","verdict":"pass","expected":"down-left","observed":"lowered gaze beginning a screen-left head turn","reason":"starts the lower-left arc"},
+    {"direction":"225","verdict":"pass","expected":"down-left","observed":"three-quarter screen-left gaze below center","reason":"both left and down cues are visible"},
+    {"direction":"247.5","verdict":"pass","expected":"down-left","observed":"near-horizontal left gaze retaining a down cue","reason":"continues smoothly toward 270"},
+    {"direction":"270","verdict":"pass","expected":"left","observed":"pupils, nose, face surface and hair overlap point screen-left","reason":"left cardinal is visually opposed to 090"},
+    {"direction":"292.5","verdict":"pass","expected":"up-left","observed":"screen-left face with pupils beginning to rise","reason":"enters the upper-left quadrant"},
+    {"direction":"315","verdict":"pass","expected":"up-left","observed":"leftward face with clearly raised gaze and chin","reason":"both left and up cues are visible"},
+    {"direction":"337.5","verdict":"pass","expected":"up-left","observed":"near-up gaze retaining a small screen-left turn","reason":"ends the loop without direction reversal"}
+  ],
+  "reviewWarnings": [
+    "The 270-to-292.5 pixel difference is a local metric outlier, but labeled normal-size review shows a continuous left-to-up-left transition with no reversal.",
+    "The 337.5-to-000 wrap pixel difference is a local metric outlier, but scale, baseline, identity, and the upper-left-to-up direction remain continuous.",
+    "The final continuity report contains no alpha-hole, area-ratio, or high-center-shift warning."
+  ]
+}

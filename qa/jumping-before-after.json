@@ -1,0 +1,194 @@
+{
+  "verdict": "new_more_natural",
+  "before": {
+    "summary": {
+      "spriteCenterRange": 0.5,
+      "lowerBodyCenterRange": 3.73,
+      "topSequence": [
+        39,
+        2,
+        10,
+        2,
+        13
+      ],
+      "bottomSequence": [
+        202,
+        197,
+        189,
+        200,
+        204
+      ]
+    },
+    "frames": [
+      {
+        "index": 0,
+        "label": "anticipation",
+        "bbox": [
+          32,
+          39,
+          159,
+          202
+        ],
+        "spriteCenterX": 95.5,
+        "lowerBodyCentroidX": 93.69,
+        "top": 39,
+        "bottom": 202
+      },
+      {
+        "index": 1,
+        "label": "lift",
+        "bbox": [
+          22,
+          2,
+          169,
+          197
+        ],
+        "spriteCenterX": 95.5,
+        "lowerBodyCentroidX": 94.14,
+        "top": 2,
+        "bottom": 197
+      },
+      {
+        "index": 2,
+        "label": "apex",
+        "bbox": [
+          21,
+          10,
+          171,
+          189
+        ],
+        "spriteCenterX": 96.0,
+        "lowerBodyCentroidX": 95.22,
+        "top": 10,
+        "bottom": 189
+      },
+      {
+        "index": 3,
+        "label": "descent",
+        "bbox": [
+          26,
+          2,
+          166,
+          200
+        ],
+        "spriteCenterX": 96.0,
+        "lowerBodyCentroidX": 96.38,
+        "top": 2,
+        "bottom": 200
+      },
+      {
+        "index": 4,
+        "label": "landing",
+        "bbox": [
+          32,
+          13,
+          160,
+          204
+        ],
+        "spriteCenterX": 96.0,
+        "lowerBodyCentroidX": 97.42,
+        "top": 13,
+        "bottom": 204
+      }
+    ]
+  },
+  "after": {
+    "summary": {
+      "spriteCenterRange": 0.5,
+      "lowerBodyCenterRange": 1.1,
+      "topSequence": [
+        49,
+        3,
+        5,
+        3,
+        49
+      ],
+      "bottomSequence": [
+        203,
+        197,
+        161,
+        197,
+        203
+      ]
+    },
+    "frames": [
+      {
+        "index": 0,
+        "label": "anticipation",
+        "bbox": [
+          36,
+          49,
+          156,
+          203
+        ],
+        "spriteCenterX": 96.0,
+        "lowerBodyCentroidX": 95.88,
+        "top": 49,
+        "bottom": 203
+      },
+      {
+        "index": 1,
+        "label": "lift",
+        "bbox": [
+          30,
+          3,
+          163,
+          197
+        ],
+        "spriteCenterX": 96.5,
+        "lowerBodyCentroidX": 96.29,
+        "top": 3,
+        "bottom": 197
+      },
+      {
+        "index": 2,
+        "label": "apex",
+        "bbox": [
+          28,
+          5,
+          164,
+          161
+        ],
+        "spriteCenterX": 96.0,
+        "lowerBodyCentroidX": 95.46,
+        "top": 5,
+        "bottom": 161
+      },
+      {
+        "index": 3,
+        "label": "descent",
+        "bbox": [
+          30,
+          3,
+          163,
+          197
+        ],
+        "spriteCenterX": 96.5,
+        "lowerBodyCentroidX": 96.56,
+        "top": 3,
+        "bottom": 197
+      },
+      {
+        "index": 4,
+        "label": "landing",
+        "bbox": [
+          36,
+          49,
+          157,
+          203
+        ],
+        "spriteCenterX": 96.5,
+        "lowerBodyCentroidX": 95.74,
+        "top": 49,
+        "bottom": 203
+      }
+    ]
+  },
+  "visualReasons": [
+    "single vertical axis",
+    "symmetric takeoff and landing",
+    "semantic apex at frame 2",
+    "symmetric tucked knees at apex",
+    "final atlas scale matches the surrounding pet states"
+  ]
+}

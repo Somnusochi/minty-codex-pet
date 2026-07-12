@@ -1,6 +1,7 @@
 {
   "id": "minty-codex-pet",
   "displayName": "Minty — Codex Pet",
-  "description": "A mint-haired animated Codex companion who codes, waits, runs, waves, and reviews your changes.",
+  "description": "A mint-haired animated Codex companion with nine activity animations and sixteen v2 look directions.",
+  "spriteVersionNumber": 2,
   "spritesheetPath": "spritesheet.webp"
 }

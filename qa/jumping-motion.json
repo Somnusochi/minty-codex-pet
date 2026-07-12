@@ -1,0 +1,81 @@
+{
+  "ok": true,
+  "frameCount": 5,
+  "maxSpriteCenterRange": 0.5,
+  "maxLowerBodyCenterRange": 1.1,
+  "takeoffLandingBottomEqual": true,
+  "semanticApexFrameIndex": 2,
+  "frames": [
+    {
+      "index": 0,
+      "label": "anticipation",
+      "bbox": [
+        36,
+        49,
+        156,
+        203
+      ],
+      "spriteCenterX": 96.0,
+      "lowerBodyCentroidX": 95.88,
+      "top": 49,
+      "bottom": 203
+    },
+    {
+      "index": 1,
+      "label": "lift",
+      "bbox": [
+        30,
+        3,
+        163,
+        197
+      ],
+      "spriteCenterX": 96.5,
+      "lowerBodyCentroidX": 96.29,
+      "top": 3,
+      "bottom": 197
+    },
+    {
+      "index": 2,
+      "label": "apex",
+      "bbox": [
+        28,
+        5,
+        164,
+        161
+      ],
+      "spriteCenterX": 96.0,
+      "lowerBodyCentroidX": 95.46,
+      "top": 5,
+      "bottom": 161
+    },
+    {
+      "index": 3,
+      "label": "descent",
+      "bbox": [
+        30,
+        3,
+        163,
+        197
+      ],
+      "spriteCenterX": 96.5,
+      "lowerBodyCentroidX": 96.56,
+      "top": 3,
+      "bottom": 197
+    },
+    {
+      "index": 4,
+      "label": "landing",
+      "bbox": [
+        36,
+        49,
+        157,
+        203
+      ],
+      "spriteCenterX": 96.5,
+      "lowerBodyCentroidX": 95.74,
+      "top": 49,
+      "bottom": 203
+    }
+  ],
+  "note": "apex uses a shorter symmetric tuck; foot/body height, not hair top, carries the apex"
+}
