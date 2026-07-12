@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "reviewer": "original-v2-full-frame-restore-review",
+  "reviewer": "parent-review-following-user-directed-v32-uniform-proportion-calibration",
   "directions": [
     {"direction":"000","verdict":"pass","expected":"up","observed":"frontal face with raised pupils and lifted chin","reason":"vertical up cue is clear at pet size"},
     {"direction":"022.5","verdict":"pass","expected":"up-right","observed":"raised gaze with a small screen-right head turn","reason":"both axes begin the clockwise right arc"},
@@ -20,8 +20,10 @@
     {"direction":"337.5","verdict":"pass","expected":"up-left","observed":"near-up gaze retaining a small screen-left turn","reason":"ends the loop without direction reversal"}
   ],
   "reviewWarnings": [
-    "Row 9 now uses the original V2 complete right-facing frames with no face, hair, or head compositing.",
-    "The continuity tool reports transparent spans near the legs and shoes as interior holes; labeled review confirms these are intentional gaps between body parts, not missing pixels in the character.",
-    "The 157.5-to-180 and 337.5-to-000 silhouette transitions are larger because row 9 and row 10 use coherent full poses; labeled review confirms one clockwise loop with no duplicate face, direction reversal, or baseline mismatch."
+    "Row 9 uses the complete approved v32 right-facing frames with one shared proportion calibration; no regenerated frame, face compositing, head compositing, or partial body patching is present.",
+    "Recovered HD row 10 is unchanged and was not regenerated.",
+    "The 337.5-to-000 area ratio is 1.005 after calibration, so the up-loop boundary no longer contains a scale pop.",
+    "The remaining 157.5-to-180 area ratio of 1.089 is accepted as the natural lowered three-quarter pose; shoe centers, soles, and lower-body scale remain registered.",
+    "The continuity tool reports one transparent span in 337.5; labeled review confirms it is intentional negative space between body parts rather than a missing interior band."
   ]
 }

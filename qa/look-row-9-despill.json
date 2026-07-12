@@ -1,7 +1,10 @@
 {
   "ok": true,
-  "skipped": true,
-  "reason": "The restored original V2 row is already transparent and contains no chroma-key background.",
+  "skipped": false,
+  "scope": "atlas row 9 only",
+  "algorithm": "edge-local-chroma-spill-suppression",
+  "changedPixels": 19262,
   "alphaPreserved": true,
-  "changedPixels": 0
+  "baseRows0To8PreservedPixelExact": true,
+  "reason": "The final calibrated v32 row received the same single edge cleanup as HD row 10 before lossless WebP packaging."
 }

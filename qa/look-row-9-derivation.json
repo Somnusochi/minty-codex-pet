@@ -1,16 +1,34 @@
 {
   "ok": true,
-  "method": "original-v2-complete-frame-restore",
-  "source": "/private/tmp/minty-motion-v2/qa/original-look-row9-right-arc.png",
+  "method": "v32-complete-row-uniform-proportion-calibration",
+  "source": "qa/source-strips/look-row-9-right-final.png",
   "frameCount": 8,
+  "coherentGeneratedRow": true,
+  "allFrameContentFromV32": true,
+  "newFrameGenerationAfterV32": false,
   "faceCompositing": false,
   "headCompositing": false,
   "partialBodyPatching": false,
+  "perFrameScaling": false,
+  "uniformAcrossAllFrames": true,
+  "proportionCalibration": {
+    "horizontalSourceScale": 1.09,
+    "sourceMedianHeight": 193.0,
+    "targetMedianHeight": 197.0,
+    "sharedFinalScale": 1.0207253886010363,
+    "purpose": "Match the approved standard rows and recovered HD row 10 without changing v32 pose content or timing."
+  },
+  "shoeRegistration": {
+    "centerX": 96.0,
+    "baseline": 203,
+    "maxCenterError": 0.5,
+    "maxBaselineError": 0
+  },
   "row10Regenerated": false,
   "row10ArtPreserved": true,
+  "row10Source": "qa/source-strips/look-row-10-hd-reference.png",
+  "baseRows0To8PixelExact": true,
   "ornamentSide": "viewer-left",
-  "wholeFrameTranslation": [0, -1],
-  "shoeBaseline": 203,
   "directions": [
     "000",
     "022.5",
@@ -21,5 +39,11 @@
     "135",
     "157.5"
   ],
-  "reason": "The face-layer derivation was rejected because it produced two overlapping faces. The final row restores coherent complete V2 frames and applies only one shared integer baseline translation."
+  "boundaryReview": {
+    "337.5To000AreaRatio": 1.0048132683832058,
+    "157.5To180AreaRatio": 1.0892125338881533,
+    "lowHeadAreaReductionAccepted": true,
+    "note": "The up-loop boundary is volume matched. The remaining reduction at 157.5 is the expected lowered three-quarter head pose rather than a scale change."
+  },
+  "reason": "Later redraw candidates introduced invalid frames and were rejected. The final atlas preserves the visually approved v32 eight-frame right arc, applies one shared proportion calibration to the complete row, locks shoe centers and soles, and keeps the recovered original HD row 10 unchanged."
 }

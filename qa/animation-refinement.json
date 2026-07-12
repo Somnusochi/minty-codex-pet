@@ -106,314 +106,242 @@
       203
     ]
   },
-  "look_row_9": [
-    {
-      "index": 0,
-      "translation": [
-        0,
-        -1
-      ],
-      "source_bbox": [
-        31,
-        8,
-        158,
-        204
-      ],
-      "output_bbox": [
-        31,
-        7,
-        158,
-        203
-      ]
-    },
-    {
-      "index": 1,
-      "translation": [
-        0,
-        -1
-      ],
-      "source_bbox": [
-        32,
-        7,
-        151,
-        204
-      ],
-      "output_bbox": [
-        32,
-        6,
-        151,
-        203
-      ]
-    },
-    {
-      "index": 2,
-      "translation": [
-        0,
-        -1
-      ],
-      "source_bbox": [
-        30,
-        7,
-        147,
-        204
-      ],
-      "output_bbox": [
-        30,
-        6,
-        147,
-        203
-      ]
-    },
-    {
-      "index": 3,
-      "translation": [
-        0,
-        -1
-      ],
-      "source_bbox": [
-        31,
-        6,
-        145,
-        204
-      ],
-      "output_bbox": [
-        31,
-        5,
-        145,
-        203
-      ]
-    },
-    {
-      "index": 4,
-      "translation": [
-        0,
-        -1
-      ],
-      "source_bbox": [
-        31,
-        6,
-        142,
-        204
-      ],
-      "output_bbox": [
-        31,
-        5,
-        142,
-        203
-      ]
-    },
-    {
-      "index": 5,
-      "translation": [
-        0,
-        -1
-      ],
-      "source_bbox": [
-        34,
-        8,
-        144,
-        204
-      ],
-      "output_bbox": [
-        34,
-        7,
-        144,
-        203
-      ]
-    },
-    {
-      "index": 6,
-      "translation": [
-        0,
-        -1
-      ],
-      "source_bbox": [
-        34,
-        11,
-        147,
-        204
-      ],
-      "output_bbox": [
-        34,
-        10,
-        147,
-        203
-      ]
-    },
-    {
-      "index": 7,
-      "translation": [
-        0,
-        -1
-      ],
-      "source_bbox": [
-        34,
-        11,
-        149,
-        204
-      ],
-      "output_bbox": [
-        34,
-        10,
-        149,
-        203
-      ]
-    }
-  ],
+  "look_row_9": {
+    "source": "qa/source-strips/look-row-9-right-final.png",
+    "coherent_frame_source": "v32",
+    "horizontal_source_scale": 1.09,
+    "source_registration_scale": 0.547486033519553,
+    "shared_scale": 1.0207253886010363,
+    "target_median_height": 197.0,
+    "body_part_pixels_modified": true,
+    "operation": "whole-frame shared-scale resize and integer translation",
+    "shoe_center_x": 96.0,
+    "shoe_baseline": 203,
+    "max_center_error": 0.5,
+    "max_baseline_error": 0,
+    "frames": [
+      {
+        "index": 0,
+        "translation": [
+          -1,
+          0
+        ],
+        "shoe_bbox": [
+          76,
+          197,
+          116,
+          203
+        ]
+      },
+      {
+        "index": 1,
+        "translation": [
+          -10,
+          0
+        ],
+        "shoe_bbox": [
+          77,
+          197,
+          116,
+          203
+        ]
+      },
+      {
+        "index": 2,
+        "translation": [
+          -12,
+          0
+        ],
+        "shoe_bbox": [
+          76,
+          197,
+          115,
+          203
+        ]
+      },
+      {
+        "index": 3,
+        "translation": [
+          -14,
+          0
+        ],
+        "shoe_bbox": [
+          77,
+          197,
+          115,
+          203
+        ]
+      },
+      {
+        "index": 4,
+        "translation": [
+          -12,
+          0
+        ],
+        "shoe_bbox": [
+          77,
+          197,
+          115,
+          203
+        ]
+      },
+      {
+        "index": 5,
+        "translation": [
+          -12,
+          0
+        ],
+        "shoe_bbox": [
+          77,
+          197,
+          115,
+          203
+        ]
+      },
+      {
+        "index": 6,
+        "translation": [
+          -12,
+          0
+        ],
+        "shoe_bbox": [
+          77,
+          197,
+          115,
+          203
+        ]
+      },
+      {
+        "index": 7,
+        "translation": [
+          -12,
+          0
+        ],
+        "shoe_bbox": [
+          78,
+          197,
+          115,
+          203
+        ]
+      }
+    ]
+  },
   "ok": true,
-  "look_row_10": [
-    {
-      "index": 0,
-      "translation": [
-        0,
-        0
-      ],
-      "source_bbox": [
-        34,
-        6,
-        161,
-        203
-      ],
-      "output_bbox": [
-        34,
-        6,
-        161,
-        203
-      ]
-    },
-    {
-      "index": 1,
-      "translation": [
-        0,
-        0
-      ],
-      "source_bbox": [
-        39,
-        6,
-        164,
-        203
-      ],
-      "output_bbox": [
-        39,
-        6,
-        164,
-        203
-      ]
-    },
-    {
-      "index": 2,
-      "translation": [
-        0,
-        0
-      ],
-      "source_bbox": [
-        39,
-        6,
-        162,
-        203
-      ],
-      "output_bbox": [
-        39,
-        6,
-        162,
-        203
-      ]
-    },
-    {
-      "index": 3,
-      "translation": [
-        0,
-        0
-      ],
-      "source_bbox": [
-        42,
-        9,
-        162,
-        203
-      ],
-      "output_bbox": [
-        42,
-        9,
-        162,
-        203
-      ]
-    },
-    {
-      "index": 4,
-      "translation": [
-        0,
-        0
-      ],
-      "source_bbox": [
-        42,
-        9,
-        162,
-        203
-      ],
-      "output_bbox": [
-        42,
-        9,
-        162,
-        203
-      ]
-    },
-    {
-      "index": 5,
-      "translation": [
-        0,
-        0
-      ],
-      "source_bbox": [
-        43,
-        10,
-        164,
-        203
-      ],
-      "output_bbox": [
-        43,
-        10,
-        164,
-        203
-      ]
-    },
-    {
-      "index": 6,
-      "translation": [
-        0,
-        0
-      ],
-      "source_bbox": [
-        43,
-        10,
-        165,
-        203
-      ],
-      "output_bbox": [
-        43,
-        10,
-        165,
-        203
-      ]
-    },
-    {
-      "index": 7,
-      "translation": [
-        0,
-        0
-      ],
-      "source_bbox": [
-        43,
-        13,
-        161,
-        203
-      ],
-      "output_bbox": [
-        43,
-        13,
-        161,
-        203
-      ]
-    }
-  ],
-  "look_method": "original V2 complete row-9 frame restore; no face/head compositing; shared baseline translation only"
+  "look_row_10": {
+    "source": "qa/source-strips/look-row-10-hd-reference.png",
+    "regenerated": false,
+    "shared_scale": 1.0,
+    "operation": "whole-frame integer translation only",
+    "shoe_center_x": 96.0,
+    "shoe_baseline": 203,
+    "max_center_error": 0.5,
+    "max_baseline_error": 0,
+    "frames": [
+      {
+        "index": 0,
+        "translation": [
+          2,
+          1
+        ],
+        "shoe_bbox": [
+          79,
+          197,
+          114,
+          203
+        ]
+      },
+      {
+        "index": 1,
+        "translation": [
+          4,
+          1
+        ],
+        "shoe_bbox": [
+          80,
+          197,
+          113,
+          203
+        ]
+      },
+      {
+        "index": 2,
+        "translation": [
+          4,
+          1
+        ],
+        "shoe_bbox": [
+          80,
+          197,
+          113,
+          203
+        ]
+      },
+      {
+        "index": 3,
+        "translation": [
+          4,
+          1
+        ],
+        "shoe_bbox": [
+          79,
+          197,
+          113,
+          203
+        ]
+      },
+      {
+        "index": 4,
+        "translation": [
+          8,
+          1
+        ],
+        "shoe_bbox": [
+          78,
+          197,
+          113,
+          203
+        ]
+      },
+      {
+        "index": 5,
+        "translation": [
+          4,
+          1
+        ],
+        "shoe_bbox": [
+          79,
+          197,
+          114,
+          203
+        ]
+      },
+      {
+        "index": 6,
+        "translation": [
+          1,
+          1
+        ],
+        "shoe_bbox": [
+          78,
+          197,
+          114,
+          203
+        ]
+      },
+      {
+        "index": 7,
+        "translation": [
+          1,
+          1
+        ],
+        "shoe_bbox": [
+          78,
+          197,
+          114,
+          203
+        ]
+      }
+    ]
+  },
+  "look_method": "approved v32 complete row-9 frame family; one shared proportion calibration across all eight frames; recovered HD row 10 preserved; no regenerated-frame mixing or face/head compositing"
 }

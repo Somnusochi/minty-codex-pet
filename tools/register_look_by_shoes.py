@@ -56,18 +56,23 @@ def components(points: set[tuple[int, int]]) -> list[list[tuple[int, int]]]:
 
 
 def shoe_geometry(cell: Image.Image) -> dict[str, float | int | list[int]]:
-    groups = [
-        group
-        for group in components(shoe_mask(cell))
-        if max(y for _, y in group) + 1 >= 195
-    ]
-    if len(groups) < 2:
-        raise SystemExit("could not identify both shoes in generated look frame")
-    points = [point for group in groups for point in group]
-    left = min(x for x, _ in points)
-    top = min(y for _, y in points)
-    right = max(x for x, _ in points) + 1
+    points = shoe_mask(cell)
+    if not points:
+        raise SystemExit("could not identify shoes in generated look frame")
+
+    # Measure a bottom-relative sole band instead of selecting components with
+    # an absolute y cutoff. Generated shoes contain several detached antialias
+    # islands; an integer vertical registration used to make an island cross
+    # the cutoff, changing the measured center after the translation itself.
     bottom = max(y for _, y in points) + 1
+    sole_points = [(x, y) for x, y in points if y >= bottom - 6]
+    left_points = [(x, y) for x, y in sole_points if x < CELL_WIDTH // 2]
+    right_points = [(x, y) for x, y in sole_points if x >= CELL_WIDTH // 2]
+    if len(left_points) < 5 or len(right_points) < 5:
+        raise SystemExit("could not identify both shoes in generated look frame")
+    left = min(x for x, _ in sole_points)
+    top = min(y for _, y in sole_points)
+    right = max(x for x, _ in sole_points) + 1
     return {
         "bbox": [left, top, right, bottom],
         "center_x": (left + right) / 2,
@@ -169,7 +174,7 @@ def main() -> None:
         "frames": frames,
         "max_center_error": max(center_errors),
         "max_bottom_error": max(bottom_errors),
-        "body_part_pixels_modified": False,
+        "body_part_pixels_modified": abs(shared_scale - 1.0) >= 1e-9,
         "operation": (
             "whole-frame integer translation only"
             if abs(shared_scale - 1.0) < 1e-9
