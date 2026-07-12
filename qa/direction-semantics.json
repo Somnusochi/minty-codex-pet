@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "reviewer": "hq-derived-labeled-normal-size-right-left-review",
+  "reviewer": "original-v2-full-frame-restore-review",
   "directions": [
     {"direction":"000","verdict":"pass","expected":"up","observed":"frontal face with raised pupils and lifted chin","reason":"vertical up cue is clear at pet size"},
     {"direction":"022.5","verdict":"pass","expected":"up-right","observed":"raised gaze with a small screen-right head turn","reason":"both axes begin the clockwise right arc"},
@@ -20,8 +20,8 @@
     {"direction":"337.5","verdict":"pass","expected":"up-left","observed":"near-up gaze retaining a small screen-left turn","reason":"ends the loop without direction reversal"}
   ],
   "reviewWarnings": [
-    "The continuity tool compares alpha silhouettes, so 000-to-022.5 reports zero alpha difference because the outer hair and lower body are intentionally locked; an RGBA comparison confirms 4485 changed pixels in the face region.",
-    "The 022.5-to-045, 067.5-to-090, 270-to-292.5, and 315-to-337.5 alpha differences are mirrored silhouette transitions; labeled review confirms the clockwise gaze sequence and opposite 090/270 cardinals.",
-    "The final continuity report contains no alpha holes, high center shift, high area ratio, baseline mismatch, or size warning."
+    "Row 9 now uses the original V2 complete right-facing frames with no face, hair, or head compositing.",
+    "The continuity tool reports transparent spans near the legs and shoes as interior holes; labeled review confirms these are intentional gaps between body parts, not missing pixels in the character.",
+    "The 157.5-to-180 and 337.5-to-000 silhouette transitions are larger because row 9 and row 10 use coherent full poses; labeled review confirms one clockwise loop with no duplicate face, direction reversal, or baseline mismatch."
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ok": true,
   "skipped": true,
-  "reason": "The final row is derived from existing transparent HD atlas pixels and contains no chroma-key background.",
+  "reason": "The restored original V2 row is already transparent and contains no chroma-key background.",
   "alphaPreserved": true,
   "changedPixels": 0
 }

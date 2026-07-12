@@ -111,18 +111,18 @@
       "index": 0,
       "translation": [
         0,
-        1
+        -1
       ],
       "source_bbox": [
-        43,
-        12,
-        161,
-        202
+        31,
+        8,
+        158,
+        204
       ],
       "output_bbox": [
-        43,
-        13,
-        161,
+        31,
+        7,
+        158,
         203
       ]
     },
@@ -130,18 +130,18 @@
       "index": 1,
       "translation": [
         0,
-        1
+        -1
       ],
       "source_bbox": [
-        43,
-        12,
-        161,
-        202
+        32,
+        7,
+        151,
+        204
       ],
       "output_bbox": [
-        43,
-        13,
-        161,
+        32,
+        6,
+        151,
         203
       ]
     },
@@ -149,18 +149,18 @@
       "index": 2,
       "translation": [
         0,
-        1
+        -1
       ],
       "source_bbox": [
-        43,
-        9,
-        165,
-        202
+        30,
+        7,
+        147,
+        204
       ],
       "output_bbox": [
-        43,
-        10,
-        165,
+        30,
+        6,
+        147,
         203
       ]
     },
@@ -168,18 +168,18 @@
       "index": 3,
       "translation": [
         0,
-        1
+        -1
       ],
       "source_bbox": [
-        43,
-        9,
-        164,
-        202
+        31,
+        6,
+        145,
+        204
       ],
       "output_bbox": [
-        43,
-        10,
-        164,
+        31,
+        5,
+        145,
         203
       ]
     },
@@ -187,18 +187,18 @@
       "index": 4,
       "translation": [
         0,
-        1
+        -1
       ],
       "source_bbox": [
-        42,
-        8,
-        162,
-        202
+        31,
+        6,
+        142,
+        204
       ],
       "output_bbox": [
-        42,
-        9,
-        162,
+        31,
+        5,
+        142,
         203
       ]
     },
@@ -206,18 +206,18 @@
       "index": 5,
       "translation": [
         0,
-        1
+        -1
       ],
       "source_bbox": [
-        42,
+        34,
         8,
-        162,
-        202
+        144,
+        204
       ],
       "output_bbox": [
-        42,
-        9,
-        162,
+        34,
+        7,
+        144,
         203
       ]
     },
@@ -225,18 +225,18 @@
       "index": 6,
       "translation": [
         0,
-        1
+        -1
       ],
       "source_bbox": [
-        39,
-        5,
-        162,
-        202
+        34,
+        11,
+        147,
+        204
       ],
       "output_bbox": [
-        39,
-        6,
-        162,
+        34,
+        10,
+        147,
         203
       ]
     },
@@ -244,18 +244,18 @@
       "index": 7,
       "translation": [
         0,
-        1
+        -1
       ],
       "source_bbox": [
-        39,
-        5,
-        164,
-        202
+        34,
+        11,
+        149,
+        204
       ],
       "output_bbox": [
-        39,
-        6,
-        164,
+        34,
+        10,
+        149,
         203
       ]
     }
@@ -285,13 +285,13 @@
       "index": 1,
       "translation": [
         0,
-        1
+        0
       ],
       "source_bbox": [
         39,
-        5,
+        6,
         164,
-        202
+        203
       ],
       "output_bbox": [
         39,
@@ -304,13 +304,13 @@
       "index": 2,
       "translation": [
         0,
-        1
+        0
       ],
       "source_bbox": [
         39,
-        5,
+        6,
         162,
-        202
+        203
       ],
       "output_bbox": [
         39,
@@ -323,13 +323,13 @@
       "index": 3,
       "translation": [
         0,
-        1
+        0
       ],
       "source_bbox": [
         42,
-        8,
+        9,
         162,
-        202
+        203
       ],
       "output_bbox": [
         42,
@@ -342,13 +342,13 @@
       "index": 4,
       "translation": [
         0,
-        1
+        0
       ],
       "source_bbox": [
         42,
-        8,
+        9,
         162,
-        202
+        203
       ],
       "output_bbox": [
         42,
@@ -361,13 +361,13 @@
       "index": 5,
       "translation": [
         0,
-        1
+        0
       ],
       "source_bbox": [
         43,
-        9,
+        10,
         164,
-        202
+        203
       ],
       "output_bbox": [
         43,
@@ -380,13 +380,13 @@
       "index": 6,
       "translation": [
         0,
-        1
+        0
       ],
       "source_bbox": [
         43,
-        9,
+        10,
         165,
-        202
+        203
       ],
       "output_bbox": [
         43,
@@ -399,13 +399,13 @@
       "index": 7,
       "translation": [
         0,
-        1
+        0
       ],
       "source_bbox": [
         43,
-        12,
+        13,
         161,
-        202
+        203
       ],
       "output_bbox": [
         43,
@@ -415,5 +415,5 @@
       ]
     }
   ],
-  "look_method": "row 9 face-direction derivation from existing HD row 10; waist-down pixels locked; both rows baseline-aligned"
+  "look_method": "original V2 complete row-9 frame restore; no face/head compositing; shared baseline translation only"
 }
