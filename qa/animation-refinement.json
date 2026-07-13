@@ -1,4 +1,12 @@
 {
+  "idle": {
+    "operation": "whole-cell copy",
+    "target_frame": 2,
+    "source_frame": 5,
+    "numbering": "zero-based atlas columns; user-facing frames 3 and 6",
+    "reason": "replace the abrupt third pose during slower playback",
+    "pixel_exact": true
+  },
   "jump_scale": 1.025,
   "jump_frames": [
     {
